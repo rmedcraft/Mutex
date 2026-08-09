@@ -51,7 +51,7 @@ client.on("messageCreate", (message) => {
         return
     }
 
-    const evilRegex = /(6|six|6️⃣|seis|sechs)\s*(or|[\,\\\/\.])*\s*(7|seven|7️⃣|siete|sept|sieben)/
+    const evilRegex = /(6|six|6️⃣|seis|sechs)\s*(or|and|[\,\\\/\.])*\s*(7|seven|7️⃣|siete|sept|sieben)/
     const content = message.cleanContent.toLowerCase()
 
     const has67 = () => {
